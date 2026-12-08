@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Only Books — kitoblar olami">
+  <link rel="stylesheet" href="style.css">
+  <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+  <title>Only Books</title>
+</head>
+<body>
+
+  <div class="top-line">
+    <p>📚 Har bir kitob — yangi bir olam</p>
+    <p class="top-note">Yetkazib berish: O‘zbekiston bo‘ylab</p>
+  </div>
+
+  <header class="header" id="home">
+    <a class="logo" href="#home">
+      <span class="logo-icon">O</span>
+      <span>ONLY<span class="logo-light">BOOKS</span></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <nav class="navigation" id="navigation">
+      <a href="#home">Bosh sahifa</a>
+      <a href="#categories">Kategoriyalar</a>
+      <a href="#books">Kitoblar</a>
+      <a href="#about">Biz haqimizda</a>
+      <a href="#contact">Aloqa</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-button" id="searchFocus">⌕</button>
+      <button class="cart-button" id="cartOpen">
+        Savat <span id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero section-wrap">
+      <div class="hero-content">
+        <span class="eyebrow">ONLY BOOKS — KITOBLAR DO‘KONI</span>
+        <h1>O‘zingizga kerakli <span>kitobni</span> toping</h1>
+        <p class="hero-description">
+          Bilim, ilhom va yangi g‘oyalar sari yo‘lni bugun boshlang.
+          Sevimli kitoblaringiz sizni kutmoqda.
+        </p>
+
+        <div class="hero-buttons">
+          <a class="primary-button" href="#books">Kitoblarni ko‘rish →</a>
+          <a class="text-button" href="#about">Biz haqimizda</a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <strong>500+</strong>
+            <small>Kitob turi</small>
+          </div>
+          <div>
+            <strong>10K+</strong>
+            <small>Mamnun mijoz</small>
+          </div>
+          <div>
+            <strong>24/7</strong>
+            <small>Onlayn xizmat</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="hero-circle"></div>
+        <div class="book-stack">
+          <div class="book book-one"><span>YANGI<br>OLAM</span></div>
+          <div class="book book-two"><span>BILIM<br>SARI</span></div>
+          <div class="book book-three"><span>ILHOM</span></div>
+        </div>
+        <div class="floating-note">✦ Bugun o‘qi, ertaga yuksal!</div>
+      </div>
+    </section>
+
+    <section class="benefits section-wrap">
+      <article class="benefit">
+        <span>🚚</span>
+        <div>
+          <h3>Tez yetkazish</h3>
+          <p>Buyurtmangizni eshigingizgacha</p>
+        </div>
+      </article>
+
+      <article class="benefit">
+        <span>✓</span>
+        <div>
+          <h3>Sifat kafolati</h3>
+          <p>Tanlangan va sifatli nashrlar</p>
+        </div>
+      </article>
+
+      <article class="benefit">
+        <span>♡</span>
+        <div>
+          <h3>Yoqimli tanlov</h3>
+          <p>Har kim uchun sevimli kitob</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section-wrap categories-section" id="categories">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">NIMANI YOQTIRASIZ?</span>
+          <h2>Kategoriyalar</h2>
+        </div>
+        <p>Kayfiyatingizga mos yo‘nalishni tanlang.</p>
+      </div>
+
+      <div class="category-grid">
+        <button class="category-card active" data-category="Barchasi">
+          <span>📚</span>
+          <strong>Barchasi</strong>
+          <small>Barcha kitoblar</small>
+        </button>
+
+        <button class="category-card" data-category="Badiiy">
+          <span>🌙</span>
+          <strong>Badiiy</strong>
+          <small>Hikoya va romanlar</small>
+        </button>
+
+        <button class="category-card" data-category="Biznes">
+          <span>💼</span>
+          <strong>Biznes</strong>
+          <small>Rivojlanish va muvaffaqiyat</small>
+        </button>
+
+        <button class="category-card" data-category="Tarix">
+          <span>🏛️</span>
+          <strong>Tarix</strong>
+          <small>O‘tmish saboqlari</small>
+        </button>
+
+        <button class="category-card" data-category="Ilmiy">
+          <span>🔬</span>
+          <strong>Ilmiy</strong>
+          <small>Fan va kashfiyotlar</small>
+        </button>
+
+        <button class="category-card" data-category="Bolalar">
+          <span>🧸</span>
+          <strong>Bolalar</strong>
+          <small>Kichkintoylar uchun</small>
+        </button>
+      </div>
+    </section>
+
+    <section class="books-section" id="books">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">SIZ UCHUN TANLADIK</span>
+            <h2>Mashhur kitoblar</h2>
+          </div>
+          <p>Kitobni tanlang va savatga qo‘shing.</p>
+        </div>
+
+        <div class="catalog-tools">
+          <label class="search-box">
+            <span>⌕</span>
+            <input type="search" id="searchInput"
+              placeholder="Kitob yoki muallif nomini yozing...">
+          </label>
+
+          <select id="sortSelect">
+            <option value="default">Tavsiya etilgan</option>
+            <option value="low">Narxi: arzonidan</option>
+            <option value="high">Narxi: qimmatidan</option>
+            <option value="name">Nomi bo‘yicha</option>
+          </select>
+        </div>
+
+        <p class="result-count" id="resultCount">Kitoblar yuklanmoqda...</p>
+
+        <div class="book-grid" id="bookGrid"></div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          Bu qidiruv bo‘yicha kitob topilmadi.
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-section section-wrap">
+      <span class="quote-mark">“</span>
+      <blockquote>
+        Kitob — insonning eng yaqin do‘sti va bilimga ochilgan eshikdir.
+      </blockquote>
+      <p>ONLY BOOKS — har kuni yangi sahifa</p>
+    </section>
+
+    <section class="about-section section-wrap" id="about">
+      <div class="about-visual">
+        <div class="about-card">
+          <span>📖</span>
+          <strong>O‘QI.</strong>
+          <strong>O‘RGAN.</strong>
+          <strong>RIVOJLAN.</strong>
+          <small>ONLY BOOKS</small>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <span class="eyebrow">BIZ KIMMIZ?</span>
+        <h2>Kitobsevarlar uchun yaratilgan makon</h2>
+        <p>
+          Only Books — o‘quvchilarga turli yo‘nalishdagi kitoblarni
+          qulay topish va tanlashga yordam beradigan onlayn kitob do‘koni.
+        </p>
+        <p>
+          Bizning maqsadimiz — kitob o‘qish madaniyatini rivojlantirish
+          va bilim olishni yanada yoqimli qilish.
+        </p>
+        <a href="#contact" class="primary-button">Biz bilan bog‘laning →</a>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="section-wrap newsletter-inner">
+        <div>
+          <span class="eyebrow">YANGILIKLARDAN XABARDOR BO‘LING</span>
+          <h2>Yangi kitoblarni o‘tkazib yubormang</h2>
+          <p>Yangiliklar va maxsus takliflar haqida xabar oling.</p>
+        </div>
+
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" id="emailInput"
+            placeholder="Email manzilingiz" required>
+          <button type="submit">Obuna bo‘lish</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">BIZ BILAN ALOQA</span>
+          <h2>Savolingiz bormi?</h2>
+        </div>
+        <p>Bizga yozing, sizga yordam beramiz.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <span>☎</span>
+          <h3>Telefon</h3>
+          <p>+998 70 075 70 71</p>
+        </div>
+
+        <div class="contact-card">
+          <span>✉</span>
+          <h3>Email</h3>
+          <p>@onlybooks.uz</p>
+        </div>
+
+        <div class="contact-card">
+          <span>⌖</span>
+          <h3>Manzil</h3>
+          <p>Toshkent, O‘zbekiston</p>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <input type="text" id="contactName"
+          placeholder="Ismingiz" required>
+
+        <input type="email" id="contactEmail"
+          placeholder="Email manzilingiz" required>
+
+        <textarea id="contactMessage"
+          placeholder="Xabaringiz..." rows="5" required></textarea>
+
+        <button class="primary-button" type="submit">
+          Xabar yuborish →
+        </button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="section-wrap footer-main">
+
+      <div class="footer-brand">
+        <a class="logo" href="#home">
+          <span class="logo-icon">O</span>
+          <span>ONLY<span class="logo-light">BOOKS</span></span>
+        </a>
+        <p>Kitoblar bilan hayotingizga yangi rang qo‘shing.</p>
+      </div>
+
+      <div>
+        <h3>Sahifalar</h3>
+        <a href="#home">Bosh sahifa</a>
+        <a href="#books">Kitoblar</a>
+        <a href="#about">Biz haqimizda</a>
+      </div>
+
+      <div>
+        <h3>Yordam</h3>
+        <a href="#contact">Aloqa</a>
+        <a href="#contact">Yetkazib berish</a>
+        <a href="#contact">Savol-javob</a>
+      </div>
+
+      <div>
+        <h3>Ijtimoiy tarmoqlar</h3>
+        <a href="#contact">Telegram</a>
+        <a href="#contact">Instagram</a>
+        <a href="#contact">YouTube</a>
+      </div>
+
+    </div>
+
+    
+    <div class="footer-bottom">
+      <p>Kitob o‘qing bilim oling</p>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <aside class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+      <h2>Sizning savatingiz</h2>
+      <button id="cartClose">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Savat hozircha bo‘sh.</p>
+    </div>
+
+    <div class="cart-footer">
+      <div>
+        <span>Jami:</span>
+        <strong id="cartTotal">0 so‘m</strong>
+      </div>
+      <button id="checkoutButton">Buyurtma berish</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
